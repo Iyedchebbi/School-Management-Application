@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #0052FF; /* Vibrant Blue */
+  --color-brand-secondary: #0A0A0A; /* Deep Black for secondary */
+  --color-brand-accent: #FF3B30; /* Red for urgency */
+  --color-brand-bg: #FAFAFA; /* Off White */
+  --color-brand-card: #FFFFFF; /* Pure White */
+  --color-brand-surface: #F3F4F6; /* Light Gray Surface */
+  --color-brand-text-primary: #111827; /* Rich Dark text */
+  --color-brand-text-secondary: #6B7280; /* Muted Slate */
+  --color-brand-border: #E5E7EB; /* Subtle Border */
+  
+  --color-brand-success: #10B981;
+  --color-brand-warning: #F59E0B;
+  --color-brand-danger: #EF4444;
+
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-outfit), var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text-primary);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 
+    0 1px 2px rgba(0,0,0,0.02),
+    0 8px 32px -4px rgba(0,0,0,0.04);
+}
+
+.brand-shadow {
+  box-shadow: 
+    0 2px 8px rgba(0,0,0,0.04),
+    0 8px 24px -4px rgba(0,0,0,0.05);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-brand-text-primary), var(--color-brand-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle pattern overlay for texture */
+.bg-texture {
+  background-image: radial-gradient(var(--color-brand-border) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
